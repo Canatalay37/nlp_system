@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yaşam Koçu | Kişisel Koçluk ve Dönüşüm</title>
+    <meta
+      name="description"
+      content="Yaşam koçu kişisel sitesi için modern, güven veren şablon."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #4e3f39;
+        --sage: #8f9c98;
+        --sage-dark: #7b8a85;
+        --clay: #cbb0b1;
+        --rose: #c8b3a7;
+        --sand: #f4eee8;
+        --cream: #faf7f4;
+        --white: #ffffff;
+        --shadow: 0 14px 28px rgba(78, 63, 57, 0.16);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Inter", system-ui, -apple-system, sans-serif;
+        color: var(--ink);
+        background: var(--cream);
+        line-height: 1.6;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      .top-bar {
+        background: var(--sage-dark);
+        color: #f4f1ec;
+        font-size: 0.85rem;
+        letter-spacing: 0.02em;
+      }
+
+      .top-bar__inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 8px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .header {
+        background: var(--sage);
+        color: #f7f3ef;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      .header__inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 18px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-family: "Playfair Display", serif;
+        font-size: 1.35rem;
+        font-weight: 600;
+      }
+
+      .logo__mark {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.55);
+        display: grid;
+        place-items: center;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+      }
+
+      .nav {
+        display: flex;
+        gap: 22px;
+        font-size: 0.95rem;
+        font-weight: 500;
+      }
+
+      .nav a {
+        position: relative;
+        padding-bottom: 4px;
+      }
+
+      .nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 2px;
+        background: #e4d5c9;
+        transition: width 0.25s ease;
+      }
+
+      .nav a:hover::after,
+      .nav a:focus::after {
+        width: 100%;
+      }
+
+      .hero {
+        min-height: 72vh;
+        color: #f8f3ef;
+        background: linear-gradient(
+            rgba(140, 123, 113, 0.55),
+            rgba(140, 123, 113, 0.55)
+          ),
+          url("hero-placeholder.jpg") center/cover no-repeat;
+        display: grid;
+        place-items: center;
+        text-align: left;
+        padding: 80px 20px 60px;
+      }
+
+      .hero__content {
+        max-width: 980px;
+        width: 100%;
+        display: grid;
+        gap: 18px;
+      }
+
+      .hero__eyebrow {
+        font-size: 0.95rem;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: #e7d8cc;
+      }
+
+      .hero__title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2.2rem, 4vw, 3.8rem);
+        margin: 0;
+      }
+
+      .hero__subtitle {
+        font-size: 1.1rem;
+        max-width: 600px;
+      }
+
+      .hero__actions {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .button {
+        padding: 12px 26px;
+        border-radius: 999px;
+        border: 1px solid transparent;
+        font-weight: 600;
+        transition: all 0.2s ease;
+      }
+
+      .button--primary {
+        background: var(--sage-dark);
+        color: #f7f3ef;
+      }
+
+      .button--primary:hover {
+        transform: translateY(-1px);
+        box-shadow: var(--shadow);
+      }
+
+      .button--ghost {
+        border-color: #d9c7bb;
+        color: #f7f3ef;
+        background: transparent;
+      }
+
+      .section {
+        padding: 70px 20px;
+      }
+
+      .section__inner {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .section__title {
+        font-family: "Playfair Display", serif;
+        font-size: 2rem;
+        margin: 0 0 14px;
+      }
+
+      .section__lead {
+        max-width: 720px;
+        color: #6a5a52;
+      }
+
+      .grid {
+        display: grid;
+        gap: 24px;
+      }
+
+      .grid--3 {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      }
+
+      .card {
+        background: var(--sand);
+        padding: 24px;
+        border-radius: 18px;
+        box-shadow: 0 8px 20px rgba(78, 63, 57, 0.08);
+      }
+
+      .card__title {
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 36px;
+        align-items: center;
+      }
+
+      .split__image {
+        background: linear-gradient(145deg, #cdb9ad, #efe4db);
+        border-radius: 24px;
+        min-height: 280px;
+        display: grid;
+        place-items: center;
+        color: #6b5c55;
+        font-weight: 600;
+      }
+
+      .cta {
+        background: var(--rose);
+        color: #f7f3ef;
+        border-radius: 28px;
+        padding: 48px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .footer {
+        background: var(--rose);
+        color: #efe4db;
+        padding: 40px 20px;
+      }
+
+      .footer__inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      }
+
+      .footer a {
+        color: #f5e9e0;
+      }
+
+      @media (max-width: 860px) {
+        .header__inner {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .nav {
+          flex-wrap: wrap;
+        }
+
+        .hero {
+          text-align: center;
+        }
+
+        .hero__content {
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="top-bar__inner">
+        <span>Hayallerine ulaşan insanlar, sürekli olarak hayallerine giden yolu izleyenlerdir.</span>
+        <span>WhatsApp: 0531 652 71 73</span>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="header__inner">
+        <a class="logo" href="#">
+          <span class="logo__mark">YK</span>
+          Yaşam Koçu
+        </a>
+        <nav class="nav">
+          <a href="#anasayfa">Anasayfa</a>
+          <a href="#kurumsal">Kurumsal</a>
+          <a href="#programlar">Eğitim Programları</a>
+          <a href="#bireysel">Bireysel Koçluk</a>
+          <a href="#blog">Blog</a>
+          <a href="#iletisim">Bize Ulaşın</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="anasayfa" class="hero">
+        <div class="hero__content">
+          <div class="hero__eyebrow">Yaşam Koçluğu</div>
+          <h1 class="hero__title">Ruhun Özüne Dokunan Dönüşüm Yolculuğu</h1>
+          <p class="hero__subtitle">
+            Bireysel koçluk, eğitim programları ve kurumsal atölyelerle hedeflerinize
+            adım adım yaklaşmanız için size eşlik ediyorum.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#iletisim">Hemen Başlayalım</a>
+            <a class="button button--ghost" href="#programlar">Programları İncele</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="kurumsal" class="section">
+        <div class="section__inner split">
+          <div>
+            <h2 class="section__title">Kurumsal Dönüşüm ve Eğitimler</h2>
+            <p class="section__lead">
+              Kurumlara özel hazırlanmış koçluk ve eğitim programlarıyla ekip
+              motivasyonu, liderlik ve iletişim becerilerini güçlendirin.
+            </p>
+            <div class="grid grid--3">
+              <div class="card">
+                <div class="card__title">Liderlik Programları</div>
+                <p>Yöneticiler için güçlü iletişim, karar alma ve strateji çalışmaları.</p>
+              </div>
+              <div class="card">
+                <div class="card__title">Takım Koçluğu</div>
+                <p>Ekip içi uyum, verimlilik ve ortak hedeflere odaklanma.</p>
+              </div>
+              <div class="card">
+                <div class="card__title">Kurumsal Atölye</div>
+                <p>Yaratıcılık, stres yönetimi ve farkındalık odaklı uygulamalar.</p>
+              </div>
+            </div>
+          </div>
+          <div class="split__image">Kurumsal Görsel Alanı</div>
+        </div>
+      </section>
+
+      <section id="programlar" class="section" style="background: var(--sand)">
+        <div class="section__inner">
+          <h2 class="section__title">Eğitim Programları</h2>
+          <p class="section__lead">
+            Kişisel gelişim, ilişki yönetimi ve hedef belirleme konularında yapılandırılmış
+            eğitimler ile sürdürülebilir değişim sağlayın.
+          </p>
+          <div class="grid grid--3">
+            <div class="card">
+              <div class="card__title">İçsel Güç Programı</div>
+              <p>Kendini tanıma, hedef netleştirme ve motivasyon teknikleri.</p>
+            </div>
+            <div class="card">
+              <div class="card__title">Duygusal Dayanıklılık</div>
+              <p>Stres yönetimi, esneklik geliştirme ve zihin-beden uyumu.</p>
+            </div>
+            <div class="card">
+              <div class="card__title">İletişim Ustalığı</div>
+              <p>Sağlıklı ilişkiler ve etkili iletişim için pratik uygulamalar.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="bireysel" class="section">
+        <div class="section__inner split">
+          <div class="split__image">Bireysel Koçluk Görseli</div>
+          <div>
+            <h2 class="section__title">Bireysel Koçluk</h2>
+            <p class="section__lead">
+              Size özel tasarlanan seanslarla hedeflerinizi netleştirin, içsel
+              kaynaklarınızı keşfedin ve sürdürülebilir adımlar atın.
+            </p>
+            <div class="card">
+              <div class="card__title">Seans Yapısı</div>
+              <p>Hedef analizi, haftalık takip ve kişiselleştirilmiş eylem planı.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="blog" class="section" style="background: var(--sand)">
+        <div class="section__inner">
+          <h2 class="section__title">Blogdan Öne Çıkanlar</h2>
+          <p class="section__lead">
+            Koçluk, motivasyon ve farkındalık üzerine güncel yazılar.
+          </p>
+          <div class="grid grid--3">
+            <article class="card">
+              <div class="card__title">Hedeflerini Netleştirmenin 5 Yolu</div>
+              <p>Küçük adımlarla büyük değişimler yaratmanın pratik önerileri.</p>
+            </article>
+            <article class="card">
+              <div class="card__title">Zihinsel Detoks Nedir?</div>
+              <p>Günlük yaşamda zihni sadeleştirmek için uygulanabilir teknikler.</p>
+            </article>
+            <article class="card">
+              <div class="card__title">Kariyerde Dönüşüm</div>
+              <p>Kariyer değişiminde cesaret ve planlama adımları.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="iletisim" class="section">
+        <div class="section__inner">
+          <div class="cta">
+            <h2 class="section__title">Bize Ulaşın</h2>
+            <p>
+              İlk görüşme için hemen randevu alın. Size en uygun koçluk planını birlikte
+              oluşturalım.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="mailto:info@yasamkocu.com">
+                E-posta Gönder
+              </a>
+              <a class="button button--ghost" href="tel:+905316527173">
+                Telefonla Ara
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div>
+          <div class="logo" style="margin-bottom: 12px">
+            <span class="logo__mark">YK</span>
+            Yaşam Koçu
+          </div>
+          <p>Kişisel dönüşüm yolculuğunuzda yanınızdayım.</p>
+        </div>
+        <div>
+          <strong>İletişim</strong>
+          <p>info@yasamkocu.com</p>
+          <p>+90 531 652 71 73</p>
+          <p>İstanbul / Türkiye</p>
+        </div>
+        <div>
+          <strong>Hızlı Linkler</strong>
+          <p><a href="#kurumsal">Kurumsal</a></p>
+          <p><a href="#programlar">Programlar</a></p>
+          <p><a href="#bireysel">Bireysel Koçluk</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
