@@ -1,4 +1,4 @@
-# YU Metodu web sitesi
+# Yüksel Uçan web sitesi
 
 Statik site. Kök dizindeki `.html` dosyaları üretilir, elle düzenlenmez.
 

@@ -17,7 +17,7 @@ document.addEventListener("keydown", (e) => {
 document.querySelector(".bar").addEventListener("focusout", (e) => {
   if (isOpen() && e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setMenu(false);
 });
-matchMedia("(min-width: 1200px)").addEventListener("change", () => setMenu(false));
+matchMedia("(min-width: 1260px)").addEventListener("change", () => setMenu(false));
 
 const bar = document.querySelector(".bar");
 const onScroll = () => {
