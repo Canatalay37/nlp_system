@@ -1,6 +1,6 @@
 # Yaşam Koçu Web Sitesi: Tasarım
 
-Durum: Tasarım yönü onaylandı (2026-12-29). Menü adları, metinler ve fotoğraflar bekleniyor; kodlama bunlar gelince başlar.
+Durum: Tasarım onaylandı, menü 2026-12-30 tarihinde geldi (`src/site.json`). Site iskeleti kuruldu; metinler ve fotoğraflar bekleniyor.
 
 ## Amaç
 Ziyaretçinin koça güvenip ilk görüşme için WhatsApp'tan yazması (varsayım, site sahibi itiraz etmedi).

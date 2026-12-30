@@ -1,0 +1,62 @@
+<!doctype html>
+<!-- Bu dosya build.mjs ile üretilir. Değişikliği src/ klasöründe yapın. -->
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{baslik}}</title>
+    <meta name="description" content="{{aciklama}}" />
+    {{robots}}
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:site_name" content="{{marka}}" />
+    <meta property="og:title" content="{{baslik}}" />
+    <meta property="og:description" content="{{aciklama}}" />
+    <meta name="theme-color" content="#5b6c67" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/belleza-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/site.css" />
+    <script src="assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#icerik">İçeriğe geç</a>
+    <header class="bar">
+      <div class="bar__inner">
+        <a class="logo" href="index.html" aria-label="{{marka}}, ana sayfa"><b>YU</b><span>Metodu</span></a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-btn__text">Menü</span><i aria-hidden="true"></i>
+        </button>
+        <nav class="nav" id="menu" aria-label="Ana menü">
+          {{menu}}
+        </nav>
+      </div>
+      <div class="bar__progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="icerik">
+{{icerik}}
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__grid">
+        <div>
+          <a class="logo" href="index.html" aria-label="{{marka}}, ana sayfa"><b>YU</b><span>Metodu</span></a>
+          <p>Kişisel dönüşüm yolculuğunuzda yanınızdayım.</p>
+        </div>
+        <nav aria-label="Alt menü">
+          <ul>
+            {{altmenu}}
+          </ul>
+        </nav>
+        <address>
+          <a href="https://wa.me/{{whatsapp}}">WhatsApp: {{telefonYazi}}</a>
+          <a href="mailto:{{eposta}}">{{eposta}}</a>
+          <span>{{sehir}}</span>
+        </address>
+      </div>
+      <p class="wrap footer__end">© {{yil}} {{marka}}</p>
+    </footer>
+
+    <a class="wa-bar" href="https://wa.me/{{whatsapp}}">WhatsApp'tan yazın</a>
+  </body>
+</html>

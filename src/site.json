@@ -1,0 +1,17 @@
+{
+  "marka": "YU Metodu",
+  "taslak": true,
+  "whatsapp": "905316527173",
+  "telefonYazi": "0531 652 71 73",
+  "eposta": "info@yasamkocu.com",
+  "sehir": "İstanbul",
+  "menu": [
+    { "ad": "Bir İsim, Bir Yaklaşım", "dosya": "bir-isim-bir-yaklasim.html" },
+    { "ad": "YU Metodu", "dosya": "yu-metodu.html" },
+    { "ad": "Seanslar", "dosya": "seanslar.html" },
+    { "ad": "Eğitimler & Workshoplar", "dosya": "egitimler-workshoplar.html" },
+    { "ad": "YU'dan Notlar", "dosya": "yudan-notlar.html" },
+    { "ad": "Merak Edilenler", "dosya": "merak-edilenler.html" },
+    { "ad": "İletişim & Randevu", "dosya": "iletisim-randevu.html", "buton": true }
+  ]
+}

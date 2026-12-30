@@ -1,0 +1,28 @@
+<!-- {"baslik": "İletişim & Randevu | YU Metodu", "aciklama": "Randevu almak ve soru sormak için WhatsApp, telefon veya e-posta ile ulaşın."} -->
+<section class="page-head"><div class="wrap"><h1>İletişim &amp; Randevu</h1><p class="lead">İlk görüşme için yazın, size en uygun koçluk planını birlikte oluşturalım.</p></div></section>
+
+<section class="section">
+  <div class="wrap split split--top">
+    <form class="form" data-whatsapp="{{whatsapp}}">
+      <label>Adınız<input name="ad" autocomplete="name" required /></label>
+      <label>Konu
+        <select name="konu">
+          <option>Bireysel seans</option>
+          <option>Eğitim veya workshop</option>
+          <option>Kurumsal çalışma</option>
+          <option>Diğer</option>
+        </select>
+      </label>
+      <label>Mesajınız<textarea name="mesaj" rows="5" required></textarea></label>
+      <button class="btn btn--sage" type="submit">WhatsApp'ta aç</button>
+      <p class="form__note">Mesajınız WhatsApp'ta hazır açılır, siz göndermeden iletilmez. Bu site bilgilerinizi kaydetmez.</p>
+      <noscript><p>Form için JavaScript gerekir. <a href="https://wa.me/{{whatsapp}}">Doğrudan WhatsApp'tan yazabilirsiniz.</a></p></noscript>
+    </form>
+    <dl class="contact">
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/{{whatsapp}}">{{telefonYazi}}</a></dd></div>
+      <div><dt>Telefon</dt><dd><a href="tel:+{{whatsapp}}">{{telefonYazi}}</a></dd></div>
+      <div><dt>E-posta</dt><dd><a href="mailto:{{eposta}}">{{eposta}}</a></dd></div>
+      <div><dt>Konum</dt><dd>{{sehir}}</dd></div>
+    </dl>
+  </div>
+</section>
