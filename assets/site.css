@@ -122,7 +122,7 @@ img { display: block; max-width: 100%; }
 .rows li { display: grid; grid-template-columns: 1fr 1.4fr; gap: 8px clamp(20px, 5vw, 72px); align-items: baseline; padding-block: 26px; border-top: 1px solid var(--rose); }
 .rows li:last-child { border-bottom: 1px solid var(--rose); }
 
-.path { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.path { margin-top: 40px; display: grid; grid-template-columns: repeat(5, 1fr); }
 .path li { display: grid; gap: 14px; align-content: start; padding-top: 30px; border-top: 2px solid var(--sage); position: relative; }
 .path li::before { content: ""; position: absolute; top: -9px; left: 0; width: 16px; height: 16px; border-radius: 50%; background: var(--sage); }
 
@@ -176,6 +176,10 @@ img { display: block; max-width: 100%; }
   .photo--sticky { position: relative; top: 0; }
   .split--flip > .photo { order: -1; }
   .rows li { grid-template-columns: 1fr; }
+  .path { margin-left: 8px; }
+  .path li { border-top: 0; border-left: 2px solid var(--sage); padding: 0 0 26px 26px; }
+  .path li:last-child { padding-bottom: 0; }
+  .path li::before { top: 5px; left: -9px; }
   .note .photo { min-height: 200px; }
   .band--cta .wrap { justify-content: flex-start; }
   .footer { padding-bottom: 92px; }
